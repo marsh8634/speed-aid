@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 37680e136c0ff7e0950e9ade8948637e848083c1 morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758707064 +0000	commit (initial): Initial commit
+37680e136c0ff7e0950e9ade8948637e848083c1 97e1ff93fef865fa1912cd63526b3445d6b65e7c morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758708714 +0000	commit: Add comprehensive dashboard and administrative features for disease monitoring
+97e1ff93fef865fa1912cd63526b3445d6b65e7c 19707361946d7775d0e4368f9af73c28e856e6c6 morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758708854 +0000	commit: Update weather data storage to ensure coordinates are stored as strings
+19707361946d7775d0e4368f9af73c28e856e6c6 a028d12072fccd0515e17352438213152e7e448c morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758708968 +0000	commit: Improve data handling and display across the application
+a028d12072fccd0515e17352438213152e7e448c 397c9248423ba795aff568b8b0d05d6354ac55be morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758709072 +0000	commit: Improve robustness of communication and health data services
+397c9248423ba795aff568b8b0d05d6354ac55be 3e14d9a5fa7805be53a27b3890e9dd8d5deaa783 morisluck52 <47946677-morisluck52@users.noreply.replit.com> 1758709104 +0000	commit: Fix error that prevented the application from running
